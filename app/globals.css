@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-poppins: Poppins, Montserrat, Arial, sans-serif;
+  --font-inter: Inter, Segoe UI, Arial, sans-serif;
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #101633;
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(47, 123, 255, 0.18);
+  color: #080b1a;
+}
+
+@layer components {
+  .section {
+    @apply mx-auto max-w-7xl px-4 py-16 md:px-6 md:py-24;
+  }
+
+  .form-input {
+    @apply min-h-12 rounded-md border border-blue-100 bg-white px-4 py-3 text-sm font-medium text-ink outline-none transition placeholder:text-slate-400 focus:border-electric focus:ring-4 focus:ring-electric/10;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-electric via-purple to-pink bg-clip-text text-transparent;
+  }
+
+  .soft-grid {
+    background-image:
+      linear-gradient(rgba(47, 123, 255, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(47, 123, 255, 0.08) 1px, transparent 1px);
+    background-size: 36px 36px;
+  }
+}
