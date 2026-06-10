@@ -37,6 +37,10 @@ export const brand = {
 
 export const navItems = [
   { label: "Home", href: "/" },
+<<<<<<< HEAD
+=======
+  { label: "Blog", href: "/blog" },
+>>>>>>> secondary
   { label: "Services", href: "/services" },
   { label: "Industries", href: "/industries" },
   { label: "Process", href: "/process" },
