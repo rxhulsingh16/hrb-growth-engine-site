@@ -8,11 +8,7 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 md:grid-cols-[1.2fr_0.8fr_0.8fr] md:px-6">
         <div>
           <div className="relative mb-5 h-16 w-44 overflow-hidden rounded-md">
-<<<<<<< HEAD
-            <Image alt="HRB Growth Engine logo" className="object-contain" fill src="/hrb-logo-cropped.jpeg" />
-=======
             <Image alt="HRB Growth Engine logo" className="object-contain" fill src="/my-logo.png" />
->>>>>>> secondary
           </div>
           <p className="max-w-md text-sm leading-7 text-blue-100">
             AI-powered growth systems, automation, branding, and performance marketing for ambitious businesses ready to scale smarter.

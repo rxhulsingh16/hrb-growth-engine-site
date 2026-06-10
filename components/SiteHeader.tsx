@@ -13,12 +13,6 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-blue-100/80 bg-white/90 backdrop-blur-xl">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:px-6">
-<<<<<<< HEAD
-        <Link className="flex items-center gap-3" href="/">
-          <span className="relative h-12 w-36 overflow-hidden rounded-md bg-navy md:w-44">
-            <Image alt="HRB Growth Engine logo" className="object-contain p-1.5" fill priority src="/hrb-logo-cropped.jpeg" />
-          </span>
-=======
         <Link href="/" className="flex items-center">
           <div className="relative h-10 w-40 md:w-44">
             <Image
@@ -29,7 +23,6 @@ export function SiteHeader() {
               className="object-contain"
             />
           </div>
->>>>>>> secondary
         </Link>
 
         <nav className="hidden items-center gap-6 lg:flex">
